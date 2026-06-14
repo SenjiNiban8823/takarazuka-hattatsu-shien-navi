@@ -1,0 +1,6 @@
+import type { Metadata } from "next";
+import { PageHero } from "@/components/PageHero";
+
+export const metadata: Metadata = { title: "更新方針・更新履歴" };
+
+export default function UpdatesPage() { return <><PageHero eyebrow="UPDATES" title="更新方針と更新履歴"><p>古い情報を案内しないため、確認方法と変更履歴を公開します。</p></PageHero><div className="shell prose"><section><h2>更新方針</h2><ul className="check-list"><li>月1回を目安に、主要な公式リンクの表示と内容を確認します。</li><li>自動確認を導入する場合も、公開反映の前に人が公式ページを確認します。</li><li>制度説明を変更するときは、根拠となる公式ページも同時に確認します。</li><li>レビュー済みの範囲と未レビューの範囲を区別して表示します。</li></ul></section><section><h2>現在のレビュー状況</h2><div className="status-panel"><span className="status-dot" /><div><strong>運営者による一次情報照合済み</strong><p>宝塚市公式ページをもとに作成しています。保護者・支援者・アクセシビリティ有識者による外部レビューは未実施です。</p></div></div></section><section><h2>更新履歴</h2><ol className="timeline"><li><time dateTime="2026-06-14">2026年6月14日</time><div><strong>Phase 2 はじめてナビ追加</strong><p>年齢と目的から公式情報への入口を案内する機能を追加。回答は保存・送信せず、診断や制度判定は行いません。</p></div></li><li><time dateTime="2026-06-14">2026年6月14日</time><div><strong>Phase 1 初版</strong><p>トップページ、公式リンク集、用語集、免責事項、更新方針を作成。宝塚市公式ページのリンクと内容を確認。</p></div></li></ol></section><section><h2>誤情報・リンク切れの報告について</h2><p>現在、報告フォームは準備中です。個人情報や個別相談を受け取らない仕組みを整えてから設置します。それまでは、掲載情報と宝塚市公式情報が異なる場合、公式情報を優先してください。</p></section></div></>; }
